@@ -1,0 +1,5 @@
+﻿ALTER TABLE Imagens
+ADD COLUMN Arquivo BYTEA NOT NULL;
+
+ALTER TABLE Imagens
+DROP COLUMN Caminho;

@@ -1,0 +1,6 @@
+@MaesterAPI_HostAddress = http://localhost:5100
+
+GET {{MaesterAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
